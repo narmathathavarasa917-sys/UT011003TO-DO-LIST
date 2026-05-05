@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width = device-width,initial=1.0">
+    <title>The Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>The Student Task Manager</h1><br>
+            <h3>Organize your Assignment & Deadline</h3>
+        </header><br><br>
+
+        <div class="add-task">
+
+
+            <input type="text" id="taskInput" placeholder="Add assignment,Exam,Project..." required>
+            <input type="date" id="dateinput" >
+
+
+        
+            <button id="addBtn">Add Task</button>
+            <button id="addClear">Clear All</button>
+        
+        </div> <br><br>
+
+        <div class="filter">
+            <button class="filter-btn active" data-filter="all"> All</button>
+            <button class="filter-btn" data-filter="pending">pending</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div><br><br>
+
+        <ul id="tasklist"> </ul>
+
+        <div class="stats">
+            <span id="taskcount">0 task left</span>
+        </div>
+    </div>
+
+
+    <script src="app.js"></script>
+
+
+
+
+
+</body>
+
+</html>
